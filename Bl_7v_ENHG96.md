@@ -24,7 +24,7 @@ Tigris
 
 Aber pald darnach find er ein see Artissa genannt durch den laufft er gewaltigklich gantzer vnd mancherley farbig auß. vn[d] sölt darnach gegen de[n] berge Tauro in ein vngeheiirs holes loch des bergs. vn[d] kumbt durch ein verporgne statt auß. vnd zeiihet mit im vil sekrauts vnd schleiims. vnnd bringt zů dem see zoranda genant alle versenckte ding herfiir vn[d] wirdt wideru[m]b ein fluss. vnd darnach abermals in verborgen durchgenge versencket. vn[d] so er .xxv<sup>m</sup>. schrit also verporge[n] gelossen ist so kumbt er wider zů land in der gegent. 
 
-Sophen bey Nympheum. also nahendt Arsenie [bey dem selbigen mercklichen][^5] fluß in d[er] gegent artheni das ir yeder so er auß eynicher vrsach möchßt vnd außlaufft seinen fluß be
+Sophen bey Nympheum. also nahendt Arsenie [bey] dem [selbigen mercklichen][^5] fluß in d[er] gegent artheni das ir yeder so er auß eynicher vrsach möchßt vnd außlaufft seinen fluß be
 
 [^1]: 'hunderttausend', in ENHG 1493.  
 [^2]: 'allerberümbtiste[n]', in ENHG 1493.  
