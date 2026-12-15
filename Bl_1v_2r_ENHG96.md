@@ -1,9 +1,9 @@
 # Das erst Blat
-## Ein kurtze beschreybung des wercks der sechs tag vo[n] dem geschöpff d[er] welte die vorrede.
+## Ein kurtze beschreybung des wercks der sechsz tag vo[n] dem geschöpff d[er] welte die vorrede.
 
 **D**Ie weill bey den allergelörtisten vnd furnemesten mannen die die waren natur vnnd geschichte beschriben haben von geschöpff der welt. vnnd von erster geburdt der menschen zweyerley wone ist. 
 
-So wöllen wir von disen vorderen zeytten den anfange nemende auff das kürtzst schreyben.
+So wöllen wir von disen vorderen zeytten den anfange nemende auff das kiirtzest schreyben.
 
 Souil sich von souer alterßhalben enthlegne[n] dingen gezym[m]en wil. 
 
@@ -11,13 +11,13 @@ Etlich haben gemeynt d[as] die welt vngeporen vn[d] vnzerstörlich. vn[d] d[as] 
 
 Etlich meinten die welt geboren vn[d] zerstörlich seyn. vn[d] sageten d[as] die mensche[n] anfang der gepurdt genomen hetten. 
 
-Vnd die kryechischen hoch erleiichten mann durch die die hystorien vnnd geschichten versamlet worde[n] sind habe[n] auch veriehen das vor anbegynnen aller dyng des hymels vn[d] der erden die weiyl noch yede ding beyeynander waren ein eynige form gewesen sey. vn[d] darnach nach absunderung vn[d] zerteylung der beyeinander gewesen pürde. die welt dise ordnu[n]g vnd gestalt die wir sehe[n] empfangen hab. 
+Vnd die kryechischen hoch erleiichten mann durch die die hystorien vnnd geschichten versamlet worde[n] sind habe[n] auch veriehen das vor anbegynnen aller dyng des hymels vn[d] der erden die weyl noch yede ding beyeynander waren ein eynige form gewesen sey. vn[d] darnach nach absunderung vn[d] zerteylung der beyeinander gewesen piirde. die welt dise ordnu[n]g vnd gestalt die wir sehe[n] empfangen hab. 
 
-Sy sagen das der in bewegnuß stetiger lufft vnd feürig teyl irer oberen stött von leichtheit wegen begert haben. vn[d] das auß diser vrsach die sunn vn[d] menig der stere[n] in dem kreyß des gantze[n] geschöpffs vmbgetrage[n] werden. 
+Sy sagen das der in bewegnuß stetiger lufft vnd feiirig teyl irer oberen stött von leichtheit wegen begert haben. vn[d] daz auß diser vrsach die sunn vn[d] menig der stere[n] in dem kreyß des gantze[n] geschöpffs vmbgetrage[n] werden. 
 
-Aber der tunckel vnd irdisch teyl sey mitsambt den feüchten dingen an dye nydersten ort von swerheyt wegen abgestige[n] nach dem aber dyse ding wermischet waren so wer auß dem feiichten d[as] meer. vn[d] auß den hörte[n] dingen d[as] lettig vn[d] gantz weich ertrich worde[n]. 
+Aber der tunckel vnd irdisch teyl sey mitsambt den feiichten dingen an dye nydersten ort von swerheyt wegen abgestige[n] nach dem aber dyse ding wermischet waren so wer auß dem feiichten d[as] meer. vn[d] auß den hörte[n] dingen d[as] lettig vn[d] gantz weich ertrich worde[n]. 
 
-Als aber d[as] erdtreich erstlich auß hitz d[er] sunne[n] dicker worde[n] wer vn[d] dar in[n] faulfeiichtigkeyte[n] mit diinne[n] heiitlin bedöckt erwuchsen do wer alßdann von sölicher pfiitschen mancherley gestalt der lebende[n] entstanden. vn[d] die. die souil merer wirm enpfangen hette[n] geriette[n] zu gefliigele hin in die obern gege[n]t. 
+Als aber d[as] erdtreich erstlich auß hitz d[er] sunne[n] dicker worde[n] wer vn[d] dar in[n] faulfeiichtigkeyte[n] mit diinne[n] heiitlin bedöckt erwuchsen do wer als dann von sölicher pfiitschen mancherley gestalt der lebende[n] entstanden. vn[d] die souil merer wirm enpfangen hette[n] geriette[n] zu gefliigele hin in die oberen gege[n]t. 
 
 Aber die trucknere vn[d] schwerere warden zu krychende[n] vnd irdische[n] thyere[n] die ding die ein wasserige natur erla[n]gt hetten warden in das eleme[n]t ires geschlechts getragen. 
 
@@ -27,25 +27,25 @@ Si sprechen in d[er] selben weyß die menschen vo[n] anfang geporen in de[n] fel
 
 Aber wiewol wir gar vil nit allein lateinisch vn[d] kriechisch sunder auch. Caldeysch vn[d] hebreysch alt vn[d] new gelert sehen die zu erzelung diss dings geschriben habe[n]. 
 
-So wölle[n] wir doch die alte[n] irthum verlassen vnd beschawe[n] die verporgen mosayschen schriffte[n] vo[n] der welt geschöffe vn[d] de[n] wercken der söchs tag sagende darin[n] dye heymlichen dinge der gantzen natur begryffen werdent.[^3]
+So wölle[n] wir doch die alte[n] irthum verlassen vnd beschawe[n] die verporgen mosayschen schriffte[n] vo[n] der welt geschöfft vn[d] den wercken der söchs tag sagende darin[n] dye heymlichen dinge der gantzen natur begryffen werdent.[^3]
 
-Dann **Moyses** der prophet ein vatter der geschichtbeschreiber gottes vol vn[d] auß himelischer dichtung des heiligen geistes des maysters der gantzen warheit hat dise ding alle begriffen dem nit alain die vnsere[n] sunder die seine[n] vnd auch die heydnischen gezeiignuß seiner menschliche[n] weißheit vn[d] erfarung aller lere vn[d] schrifft gegebe[n] habe[n]. 
+Dann **Moyses** der prophet ein vatter der geschichtbeschreiber gottes vol vn[d] auß himelischer dichtung des heiligen geistes des meysters der gantzen warheit hat dise ding alle begriffen dem nit alain die vnsere[n] sunder die seine[n] vnd auch die heydnischen gezeiignuß seiner menschliche[n] weißheit vn[d] erfarung aller lere vn[d] schrifft gegebe[n] habe[n]. 
 
-von de[m] **Salomo[n]**[^4] in seine[m] buch der weißheit als ein außleger der natur d[er] wesenden ding veriehen hat d[as] er sölich lere vo[n] de[n] innernen dinge[n] des gesetzs moysi genomen hab. 
+von de[m] **Salomo[n]**[^4] in seine[m] buch der weißheit als ein außleger der natur d[er] wesenden ding veriehen hat d[as] er sölich lere vo[n] de[n] inneren dinge[n] des gesetzs moysi genomen hab. 
 
-Diser ist als. **Lucas**[^5] vnd **Philon**[^6] bey den vnserenn fast tapffer lerer sage[n] In aller lere d[er] egyptier hoherfare[n] gewest. 
+Diser ist als. **Lucas**[^5] vnd **Philon**[^6] bey den vnseren fast tapffer lerer sage[n] In aller lere d[er] egyptier hoherfare[n] gewest. 
 
 So spricht **hermippus**[^7] das **Pitagoras**[^8] vil dings in sein philosophey auß de[n] mosayschen gesötz gewendt hab. 
 
-**Numenius philosophus**[^9] saget. nichts anders **platonen** sein dan de[n] atticischen ***moysen*** den in dem anfang seins wercks von der natur von dem geschöpff der gantze[n] welte sind gleich als eckere oder felder eins schatzs aller warer weyßheyt vergrabe[n] vn[d] diß ist erstlich beschehe[n] an de[n] ende do er von aller dinge außflus auß got von dem stapfel vo[n] der zale vo[n] der ordnung der weltlichen teyl also hoch vnd weyßlich rödet. 
+**Numenius philosophus**[^9] saget nichts anders **platonen** sein dan de[n] atticischen ***moysen*** den in dem anfang seins wercks von der natur von dem geschöpff der gantze[n] welte sind gleich als eckere oder felder eins schatzs aller warer weyßheyt vergrabe[n] vn[d] diß ist erstlich beschehe[n] an de[m] ende do er von aller dinge außflus auß got von dem stapfel vo[n] der zale vo[n] der ordnung der weltlichen teyl also hoch vnd weyßlich rödet. 
 
-Darumb was es bey den alten hebreyschen ein gesötz des auch **Ieronimus**[^10] gedenckt das niema[n]dt dan[n[ der zeitigs alters wer zu diser beschöpfung d[er] welt reychen solt. 
+Darumb was es bey den alten hebreyschen ein gesötz des auch **Ieronimus**[^10] gedenckt das niema[n]dt dan[n] der zeitigs alters wer zu diser beschöpfung d[er] welt reychen solt. 
 
 was aber die heiligisten mann **ambrosius** vnd **Augustinus**. 
 
 Item **Strabo** [^11] vn[d] **Remigius**.[^12]
 
-Vnd auß den iungeren **Egidius** vn[d] **albertus**[^13] vn[d] auch bey den kriechischen ***Philon*** **Ori**
+Vnd auß den iungere[n] **Egidius** vn[d] **albertus**[^13] vn[d] auch bey den kriechischen ***Philon***. **Ori**
 
 # Das ander Blat
 
@@ -57,21 +57,21 @@ Auch wöllen wir von den dingen die **Ionethes** oder **anchelos** oder. **Symeo
 
 Dann der selb ist an klugheit vn[d] vernufft vnd macht volko[m]men. 
 
-Es ist auch zefragen war auß got dise so grosse vnd so wunderperliche ding gemacht hab. dan[n] er hat alle ding gemacht auß nichte[n] dar vmb ist garuil gerechter vngeachtet der vnentpfintlichen vnd eitlen ding die auge[n] do hin zu wenden da der stul. da die wonu[n]g des waren gottes ist der d[as] erdtreych mit bestendiger vestikeit. auffgehenckt de[n] himel mit scheinenden sterne[n] vnderschide[n] die allerclareste[n]. sunnen vnd eynig liecht zu beweysung seiner eynigen mayestat de[n] menschliche[n] dingen angeziindet. d[as] erdtreych mit dem mere vmbringe[n]. die wasserfliiß mit ewigem abfal zefliessen gebotten den felderen sich auß zepreyten. den töllern[n] sich zesencke[n]. den welden sich mit lawbgewachs zebedöcke[n]. vn[d] die steynige[n] perg auffzesteigen verschaffet hatt. 
+Es ist auch zefragen war auß got dise so grosse vnd so wunderperliche ding gemacht hab. dan[n] er hat alle ding gemacht auß nichte[n] dar vmb ist garuil gerechter vngeachtet der vnentpfintlichen vnd eitlen ding die auge[n] do hin zu wenden da der stul. da die wonu[n]g des waren gottes ist der d[as] erdtreych mit bestendiger vestikeit auffgehenckt de[n] himel mit scheinenden sterne[n] vnderschide[n] die allerclareste[n]. sunnen vnd eynig liechte zu beweysung seiner eynigen mayestat de[n] menschliche[n] dingen angeziindet. d[as] erdtreych mit dem mere vmbringe[n]. die wasserfliiß mit ewigem abfal zefliessen gebotten den feldere[n] sich auß zepreyten. den töllern[n] sich zesencken. den welden sich mit lawbgewachs zebedöcke[n]. vn[d] die steynige[n] perg auffzesteigen verschaffet hatt. 
 
-Aber dise ding alle hat nit der **Iupiter**[^17] gemacht sunder d[er] werckmeister der welt der vrspru[n]g des pessern[n] der gene[n]t wirdt got. des anfang nit mag begryfe[n] noch auch sol gesucht werden.
+Aber dise ding alle hat nit der **Iupiter**[^17] gemacht sunder d[er] werckmeister der welt der vrsprung des pessern[n] der gene[n]t wirdt got. des anfang nit mag begryfe[n] noch auch sol gesucht werden.
 
 Genug ist de[n] mensche[n] zu volku[m]me klugheyt so er. d[as] got sey. versteet vnd annimbt vnd eret de[n] gemeynen geperer menschlichs geschlechts vnd de[n] pawmeister wunderperlich ding. 
 
-Die alten haben vo[n] dreyerley welt gesaget. vo[n] der obersten als der englischen oder vberuerstentlichen. vo[n] der himlischen. vn[d] vo[n] der vnder dem monde. dar inn wir wonen. diß ist die welt der funsternus. 
+Die alten haben vo[n] dreyerley welt gesaget. vo[n] der obersten als der englischen oder vberuerstentlichen. vo[n] der himlischen. vn[d] vo[n] der vnder dem monde. dar inn wir wonen. diß ist die welt der funsternus 
 
 Aber ihene des liechts d[er] himel wirdt vo[n] liecht vnnd fiinsternuß gemaßiget. 
 
-On dyse drey ist noch ein vierde welt in der alle die ding die in den andern[n] welte[n] sind gefunde[n] werde[n] vnd ist der me[n]sch
+On dyse drey ist noch ein vierde welt in der alle die ding die in den andern[e]n welte[n] sind gefunde[n] werde[n] vnd ist der me[n]sch
 
-In der schul ist ein gemeynß spriichworte das der mensch die kleyne welt sey. dar in[n] ein auß den elemente[n] vermischter [l]eib vnnd himlischer geyst vnd die wachsenden sele der pflantzen. vn[d] die sinlichkeyt der vnuerniiftigen thier vnd die vernunft vn[d] englisch gemiet vnd gotes gleichnus gesehen wirdt. 
+In der schul ist ein gemeynß spriichworte das der mensch die kleyne welt sey. dar in[n] ein auß den elemente[n] vermischter leib vnnd himlischer geyst vnd die wachsenden sele der pfllantzen. vn[d] die sinlichkeyte der vnuerniiftigen thier vnd die vernuft vn[d] englisch gemiet vnd gotes gleichnus gesehen wirdt. 
 
-Vo[n] disen dreyen welten hat ***moyses*** genugsamklich gesagt als got die georde[n]t hat in masse[n] im auch als wir lesen auff dem perg do er das gelernt hat gepotten ward alle ding nach dem ebenpyld das er auff dem perg sahe zemache[n].
+Vo[n] disen dreyen welten hat ***moyses*** genugsamklich gesagt als got die geord[n]et hat in masse[n] im auch als wir lesen auff dem perg do er das gelernt hat gepotten ward alle ding nach dem ebenpyld das er auff dem perg sahe zemache[n].
 
 was nun d[er] mosaysch buchstab vo[n] den volbrachte[n] wercken d[er] söchs tag lere: d[as] wöllen wir kiirtzlichen erzölen.
 
