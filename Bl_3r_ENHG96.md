@@ -6,7 +6,7 @@
 
 Aber dye finsternußen hat er gesötzt in der erden dan[n] sy begreyfft durch sich selbs nichtzit des lyechts sy ne[m]me es dan[n] von himel. 
 
-In de[n] hat er gesötzet das ewig liecht vn[d] die obern geyst vnd das ewig leben. vn[d] hinwiderum[m] in d[er] erden die finsternuß vn[d] die vndern geyst vnd de[n] tod
+In de[n] hat er gesötzet das ewig liecht vn[d] die obern geyst vnd das ewig leben. vn[d] hinwiderum[b] in d[er] erden die finsternuß vn[d] die vndern geyst vnd de[n] tod
 
 Aber in dem das ***moyses*** spricht d[as] gott beschaffen hab so stölt er damit ab drey irrung ***Platonis***[^4] **Aristotilis**[^5] vn[d] **Epicuri**[^6]. dan[n] ***Plato*** hielt d[as] got vn[d] die vorpildnuß oder gestaltnuß seiner geschöpff vn[d] yle[^7] von ewigkeit gewesen vnd im anfang die welt von dem selben yle gemacht worden wer. 
 
@@ -14,11 +14,11 @@ Die kriechen sprechen yle sey die erst vngeformet materi auß der :alle ding ges
 
 Aber got hat die welt on eyniche vorligende vn[d] vorbereyte materi beschaffen. dan[n] er w[as] zů ertrachten d[er] alleklügest vn[d] zemache[n] der allersiinnreychest ee dann er das werck der welt fiirname wan[n] in im was der brunn des volkomnen vnd volbrachten gůtzs das von dem selbe[n] gůt als ein pach entspriinge. 
 
-Er hat in anfang die engel aller creatur die ersten gemachet vnd auß dem das nicht ist. dan[n] er ist durch die ewigkeit starck. vn[d] durch die störck vnermeßner mechtigkeit: die des ends vn[d] der maße mangelt. als das leben des schöpffers.
+Er hat in anfang die engel aller creatur die ersten gemachet vnd auß dem das nicht ist. dan[n] er ist durch die ewigkeit starck. vn[d] durch die störck vnermeßner mechtigkeit: die des ends vn[d] der maße[n] mangelt. als das leben des schöpffers.
 
-Darumb w[as] wunderß ist das. ob der. der dye welt machen wolt vorhin ein materi darauß er machet fiirbereyttet. auß dem das nit w[as]. d[as] haben villeicht auch die Saraceni verstande[n] die spreche[n] das die engel von gotte auß den finsternussen zum liecht gefůrt vnd mit ewiger freiide erfiillet seyen doch ist in ötlichen dye einpildung götliches sta[m]mens nit beliben. sunder sy sind auß eygner verkerunge vom gůtten zum iibel getretten vn[d] zu teiifeln worden. 
+Darumb w[as] wunderß ist das. ob der. der dye welt machen wolt vorhin ein materi darauß er machet fiirbereytet. auß dem das nit w[as]. d[as] haben villeicht auch die Saraceni verstande[n] die sprechen das die engel von gotte auß den finsternussen zum liecht gefürt vnd mit ewiger freiide erfiillet seyen doch ist in ötlichen dye einpildung götliches sta[m]mens nit beliben. sunder sy sind auß eygner verkerunge vom gůtten zum iibel getretten vn[d] zů teiifeln worden. 
 
-Die erde w[as] eytel. das ist (als ***Ieronimus***[^8] oder die .**lxx. außlöger**[^9]) vnsihtperlich vnd vnzesamen gefügt. die er vo[n] irer zestreiilichkeyt wegen einen abgrund nennet. vn[d] die kriechyschen chaos heyssen eynen abgrund. heyst er dye erden. das ist ein materi mit dryueltiger ermessung in dye allerhöchsten tieffe außgepreytet. 
+Die erde w[as] eytel. daz ist (als ***Ieronimus***[^8] oder die .**lxx. außlöger**[^9]) vnsichtperlich vnd vnzesamen gefügt. die er vo[n] irer zestreiilichkeyt wegen einen abgrund nennet. vn[d] die kryechischen chaos heyssen eynen abgrund. heyst er dye erden. das ist ein materi mit dryueltiger ermessung in dye allerhöchsten tieffe außgepreytet. 
 
 Da von auch **Ouidius**[^10] der poet in seinem gedicht gar schön meldung thůt. vnd der geyst des herren ein werckzeiig götlicher kunst schwebet ob den wassern: als der wil einß pawherren so er yede ding zemachen verordent. so dye werck gottes volkomen sind. so wirdt die beschöpffung der ding außgedruckt in söchßer zal. des teyl sind. eins zwey drey. 
 
