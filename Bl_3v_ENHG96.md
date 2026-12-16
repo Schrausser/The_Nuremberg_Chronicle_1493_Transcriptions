@@ -11,7 +11,7 @@ Aber der nydergange wirdt dem zerströten entriisten vnd boßhafftigen gemüt z�
 Darnach hat got dye andern örter nämlich des mittages vnd mitternacht in der selbe[n] gestalt außgemessen. dye auch de[n] vordern zweyen örtern mit verwantschaft zů gesöllet werden. dan[n] das ort d[as] von wirm der sun[n]en heyßer ist das hangt dem anfang allernächst an. aber das ort das in költe vnnd ewigen gefriist qualet ist des teyles des lötzten nydergangs. wan[n] als die finsternuße dem liecht. also ist auch die költe der wirm widerwertig. darumb als die wirm dem liechte. also ist der mittag dem auffgang vnd die költ der finsternuß. also auch die mitternacht dem nidergang allernächst.
 
 ***A**Nde[m] andern tag sprach got.
-Es werde das firmament in dem mittel der wasser: vn[d] teyle die wasser von wasseren vnd er hieß d[as] frimament den himel*.[^3]
+Es werde das firmament in dem mittel der wasser: vn[d] teyle die wasser von wassern vnd er hieß d[as] frimament den himel*.[^3]
 
 Got hat das firmame[n]t gescheybelt. bewöglich. andere empfiintliche ding begreyffend gemachet. vnd auß zesammen gerunne[n] wassern in gestalt des cristals befestigt. vnd dar in[n] das an
 
