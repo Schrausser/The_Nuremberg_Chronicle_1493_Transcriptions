@@ -1,10 +1,10 @@
 # Das .vi. Blat
 
-gebenedeyet vnd geheyligt vnd ine geheyssen sabatum. das nach hebreyscher zungen ein rue bedeiittet darumb d[as] er an dem selben tag ruet von allem werck das er gemacht het.[^1] da von auch die iuden an de[m] tag von eygner arbeyte zu feyren erkant werden.
+gebenedeyet vnd geheyligt vnd ine geheyssen sabatum. daz nach hebreyscher zungen ein rue bedeiittet darumb d[as] er an dem selben tag ruet von allem werck das er gemacht het.[^1] da von auch die iuden an de[m] tag von eygner arbeyte zu feyren erkant werden.
 
-den selben tage habe[n] auch ötliche heydenische völcker vor dem gösetzt feyrlich gehalten. vnnd also seyen wir zu[m] end der götlichen wercke komen. darumbe so söllen wir den in de[m] alle sichtliche vn[d] vnsichtliche ding sind förchten. liebhaben vnd eren. vnd von dem herren des himels vo[n] dem herren aller gütter. dem gewalt gegeben ist in hymel vnnd erden. die gegenwiirtigen güter. souer die gut sind. vnd auch die waren seligkeyt des ewigen lebens suchen.
+den selben tage habe[n] auch ötliche heydenische völcker vor dem gesötzt feyrlich gehalten. vnnd also seyen wir zu[m] end der götlichen wercke komen. darumbe so söllen wir den in de[m] alle sichtliche vn[d] vnsichtliche ding sind förchten. liebhaben vnd eren. vnd von dem herren des himels vo[n] dem herren aller gütter. dem gewalt gegeben ist in hymel vnnd erden. die gegenwiirtigen güter. souer die gut sind. vnd auch die waren seligkeyt des ewigen lebens suchen.
 
-Vnderscheyd hymlischer vnd elementischer vmbkreyß
+Vnderscheyd hymlischer vnd elementischer vmbkreyß.
 
 **D**As gantz leyplich geschöpff der welt steet in zweyen dingen.
 
@@ -12,7 +12,7 @@ Nemliche in himmelischer vnnd in elementischer nature.
 
 Dye himlische natur wirdt geteylet in drey fürnemlich himel
 
-Als in den feiirigen in den cristallinischen vn[d] in d[as] firmament.
+Als in den feiirigen in den cristallinischen vn[d] in d[as] firmament
 
 Innerhalb des firmaments das der gestirnt hymel ist. werden siben vmbkreyß der siben planete[n] begriffen
 
@@ -20,11 +20,11 @@ Als Saturnus Iupiter Mars Sun[n] Venus Mercurius Mond
 
 Bey dem cristallinischen himel wirdt verstanden der erst teyl der ersten materi die nach sag des weysen geformt ist in zwen vmbkreys. vnder den der öbrer genant wirdt d[as] erst beweglich
 
-Die natur diser vmbkreys ist die. das sy alle bewegt werden außgenomen den feiirigen der ruett.
+Die natur diser vmbkreys ist die. das sy alle beweget werden außgenomen den feiirigen der ruett.
 
 Aber die elementisch natur wirdt in vier vornemlich sper geteilt als des feiires lufts erden vnd wassers.
 
-Die sper des feiirs hat drey vnderschid als den obersten der ist feiirigvn[d] den mittlen vnd vndersten der ist liecht.
+Die sper des feiirs hat drey vnderschid als den obersten der ist feiirig vn[d] den mittlen vnd vndersten der ist liecht.
 
 Der luft hat auch drey vnderschid. d[er] oberst ist scheynlich der mittel vnd vnderst liiftig. in dem obersten ist die wyrm vnnd das liecht von nehe wegen der sunne[n]. vn[d] auch im vndersten aber von wyderscheyns wegen der glentz von der erden. aber in dem mittlen vnderschid da hin der wider scheyn der glentz nit reychen mage ist költe vnd tunckelheyt dar in[n] sollen wonen die teiifel die in dysen tuncklen luft verstossen sind.
 
@@ -34,7 +34,7 @@ Dar auß samlest du zwölff vmbkreys. die die erden vn[d] wasser vmbringen die a
 
 Aber dise all vbertrift der hymel der trifeltigkeyt. der got der in allen vn[d] vber all ist.
 
-Mercke auch vo[n] gelegenheyt der vorgenanten vmbkreys vnnd planeten von der erd zu dem mond sind .[i]v<sup>m</sup>[^2]. vi<sup>c</sup>.xxv meyl
+Mercke auch vo[n] gelegenheyt der vorgenanten vmbkreys vnnd planeten von der erd zu dem mond sind .[i]v<sup>m</sup>[^2]. vi<sup>c</sup>.xxv. meyl
 
 Von dem mond zu mercurio .vij<sup>m</sup>.viij<sup>c</sup>.xiij. 
 
@@ -52,7 +52,7 @@ Von saturno zu[m] firmament .xxiij<sup>m</sup>.iiij<sup>c</sup>.xxxvi.
 
 Auß de[m] volgt d[as] vo[n] d[er] erden bis an de[n] gestirnte[n] hymel sind .C<sup>m</sup>.viiij<sup>m</sup>.iij<sup>c</sup>.lxxv. meyl.[^3]
 
-Von vnderschid der hymlische[n] yerarchey gewalt oder fiirstenthumb.
+Von vnderschid der hymlischen yerarchey gewalt oder fiirstenthumb.
 
 **A**Ber von der hymlische[n] natur haben öthlich dreyerley vnderschid gesötzet als ein vberhi[m]lische ein himlische vn[d] ein vnderhi[m]lische. 
 
