@@ -10,7 +10,7 @@ Nun sind söchß alter d[er] welt
 
 Das erst von der beschaffung der welte byß zu der sintfluß. vnd het nach hebreyscher warheyte .i<sup>m</sup>.v<sup>c</sup>. lvi. iar. 
 
-Aber nach der sag der **.lxx. außleger**[^2] .ij<sup>m</sup>. ij<sup>c</sup>.xlij. iare als **ysidorus**[^3] sötzt vn[d] vil ander den wir hyerin[n] nachuolge[n]
+Aber nach der sag der **.lxx. außleger**[^2] .ij<sup>m</sup>. ij<sup>c</sup>.xlij. iare als **ysidorus**[^3] sötzt vn[d] vil ander den wir hyerin[n] nachuolge[n].
 
 Also haben dye hebreyschen in disem alter .v<sup>c</sup>. lxxxvi. iare mynder vnd nach diser rechnung ist matusale gestorben vor d[er] sintfluß in de[m] iar als die w[as]
 
@@ -54,17 +54,17 @@ Das vierdt iugent bis in das .xlviiij. iar.
 
 Das fiinft altheyt von .l. bis in das .lxxviiij. iar.
 
-D[as] söchst heist d[as] verlebt. abkomen geneigt alter von .lxxx. iaren bis zu dem ende des lebens.
+D[as] söchst heist d[as] verlebt abkomen geneigt alter von .lxxx. iaren bis zu dem ende des lebens.
 
-**D**As erst alter der welt von adam biß zu der siintfluß hat nach der hebreyschen schrifft .i<sup>m</sup>.vi<sup>c</sup>.lvi. iar. aber nach sag d[er] ***.lxx. außleger***[^6] auch ***ysidori***[^7] vn[d] anderer d[er] zale her nach in disem buch bestimbt ist hat es gehabt .ij<sup>m</sup>.ij<sup>c</sup>.xlij. iar.
+**D**As erst alter der welt von adam biß zu der siintfluß hat nach d[er] hebreyschen schrifft .i<sup>m</sup>.vi<sup>c</sup>.lvi. iar. aber nach sag d[er] ***.lxx. außleger***[^6] auch ***ysidori***[^7] vn[d] anderer d[er] zale her nach in disem buch bestimbt ist hat es gehabt .ij<sup>m</sup>.ij<sup>c</sup>.xlij. iar.
 
 **D**Ie höchst gutheyt wolte ir gut auch anderen mitteylen darumb beschuff sy eyn verniinfftige creature die das höchst gut verstünd. verstönde lieb het liebhabende beseße vn[d] besitzende selig wer 
 
 Aber got machet den ersten menschen vn[d] formet seine[n] leib durch dienst der engel von lethen der erden in dem agker damasceno. vn[d] eingeystet in sein angesicht dye geystung des lebens das ist[^8]
 
-Er beschuff ein sel. die er dem gemachten leib vereinigt. vnd der mensch ist gemacht zu der pildnus gottes in natiirlichen dingen vnd zu seiner gleychnuß in gnadenreyche[n] dinge[n] den dann gott der herr mit wunderperlicher genade durchgossen hat.
+Er beschuff ein sel, die er dem gemachten leib vereinigt. vnd der mensch ist gemacht zu der pildnus gottes in natiirlichen dingen vnd zu seiner gleychnuß in gnadenreyche[n] dinge[n] den dann gott der herr mit wunderperlicher genade durchgossen hat.
 
-**A**Ls nun die geselten creatur der erden vnnd das gefliigel geformieret vnnd zu adam gefürt warden die zesehe[n] da den[n] adam nit gefunden ward ein helffer im gleich da sendet der herr eine[n] schlaff in adam vn[d] nam eyne auß seyne[n] rippen. erfiillet fleisch fiir sy vnd machet die zu einem weyb die ada[m] sahe vnd sprach. diß payn ist nun vo[n] meinen gepeynen. dise wirt genant. Issa[^9] das souil ist als ein weib dan[n] sy ist von eynem ma[n] genomen.[^10]
+**A**Ls nun die geselten creatur der erden vnnd das gefliigel geformieret vnnd zu adam gefürt warden die zesehe[n] da den[n] adam nit gefunden ward ein helffer im gleich da sendet der herr eine[n] schlaff in adam vn[d] nam eyne auß seyne[n] rippen. erfiillet fleisch fiir sy vnd machet die zu einem weyb die ada[m] sahe vnd sprach. diß peyn ist nun vo[n] meinen gepeynen. dise wirt genant. Issa[^9] das souil ist als ein weib dan[n] sy ist von eynem ma[n] genomen.[^10]
 
 Nun der herr füret Adam in das paradeyß vn[d] hat daselbßvon der ripp des schlaffe[n]den Euam gemacht vnd im eyn gesölleyn geformt. 
 
